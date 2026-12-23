@@ -1,19 +1,89 @@
 ---
 title: About
-description: A static site generator built with Java and Quarkus. Zero config to get started, full power of the JVM when you need it.
 layout: page
 ---
 
-# About this site
+# 김준영
 
-This site is built with [Roq](https://iamroq.dev), a static site generator powered by [Quarkus](https://quarkus.io). It combines the best of tools like Jekyll and Hugo with the Java ecosystem: zero configuration to get started, blazing fast live-reload in dev mode, and full access to Java when you need it.
+백엔드 엔지니어
 
-## Authors
+<img src="{=site.url('assets/post/profile.jpg')}" alt="profile" width="360" height="360" style="border-radius: 50%; margin: 0">
 
-<div class="authors">
-  {#for id in cdi:authors.fields}
-    {#let author=cdi:authors.get(id)}
-    {#roq/authorCard name=author.name avatar=author.avatar?? nickname=author.nickname profile=author.profile /}
-  {/for}
+<i class="fa-solid fa-envelope"></i> <a href="mailto:me@kimjunyoung.com">이메일</a>
+
+<i class="fa-solid fa-file-pdf"></i> <a href="{=site.url('assets/cv_2026.pdf')}" target="_blank">이력서</a>
+
+<i class="fa-brands fa-linkedin"></i> [링크드인](https://www.linkedin.com/in/kimjunyoung)
+
+안녕하세요, 기록을 좋아하는 백엔드 개발자 김준영입니다.
+
+주로 Java와 Spring을 사용하여 RESTful API를 설계하고 확장 가능한 서버 아키텍처를 개발하며, 안정적이고 효율적인 시스템을 기반으로 서비스의 핵심 로직을 구현하고 복잡한 문제를 해결하는 데 집중합니다. 클린 코드와 탄탄한 설계 원칙을 바탕으로 오래 지속될 수 있는 소프트웨어를 만드는 것에 깊은 관심을 두고 있으며, 유지보수성과 확장성을 고려한 시스템을 설계하여 많은 사람들이 오래도록 사용할 수 있는 플랫폼을 만드는 것, 그리고 개발을 통해 다양한 문제를 기술적으로 해결하며 사용자에게 신뢰성과 가치를 제공하는 것이 목표입니다.
+
+---
+
+### 경력
+
+<div style="display: flex; flex-direction: column; gap: 1.5rem;">
+  <div>
+    <div style="color: rgba(128, 128, 128, 0.6); font-size: 0.9rem; margin-bottom: 0.25rem;">2024년 8월 ~ 현재</div>
+    <div style="font-weight: bold;"><a href="https://www.ust21.com" target="_blank">유에스티21<i class="fa-solid fa-link"></i></a></div>백엔드 엔지니어
+  </div>
+  <div>
+    <div style="color: rgba(128, 128, 128, 0.6); font-size: 0.9rem; margin-bottom: 0.25rem;">2024년 1월 ~ 2024년 7월</div>
+    <div style="font-weight: bold;">블루코어</div>백엔드 엔지니어
+  </div>
+  <div>
+    <div style="color: rgba(128, 128, 128, 0.6); font-size: 0.9rem; margin-bottom: 0.25rem;">2023년 7월 ~ 2023년 12월</div>
+    <div style="font-weight: bold;">블루코어</div>웹개발 인턴
+  </div>
 </div>
 
+---
+
+### 프로젝트
+
+#### 2025
+* 국립환경과학원 환경위성센터 환경위성을 포함한 대기오염 관측자료의 국외 배포를 위한 서비스 체계 구축
+* [국립해양조사원 바다누리 해양정보 서비스 자료실 개발<i class="fa-solid fa-link"></i>](https://www.khoa.go.kr/oceandata/main.do)
+* 케이에듀테크 온라인 설문조사 시스템 구축
+
+#### 2024
+* [KT UMS(통합메세징시스템) API 개발 및 유지보수<i class="fa-solid fa-link"></i>](https://communis.kt.co.kr)
+
+#### 2023
+* [순천향대학교 AI빅데이터센터 개발 및 유지보수<i class="fa-solid fa-link"></i>](http://aibig.sch.ac.kr/main.do)
+* 중앙대학교 간호대학원 환자관리플랫폼 위더스 개발 및 유지보수
+
+---
+
+### 자격
+* **Google AI Essentials** Google, 2025
+* **정보처리기사** 한국산업인력공단, 2024
+* **TOPCIT** 정보통신기획평가원, 2022
+
+---
+
+### 기술
+* Java, Spring Framework
+* PostgreSQL, MySQL, Redis 
+* AWS, Docker
+
+---
+
+### 교육
+
+<div style="display: flex; flex-direction: column; gap: 1.5rem;">
+  <div>
+    <div style="color: rgba(128, 128, 128, 0.6); font-size: 0.9rem; margin-bottom: 0.25rem;">2023년 3월 ~ 2023년 12월</div>
+    <div style="font-weight: bold;"><a href="https://likelion.university/" target="_blank">멋쟁이사자처럼 대학<i class="fa-solid fa-link"></i></a></div>11기 백엔드
+  </div>
+  <div>
+    <div style="color: rgba(128, 128, 128, 0.6); font-size: 0.9rem; margin-bottom: 0.25rem;">2018년 3월 ~ 2024년 2월</div>
+    <div style="font-weight: bold;">순천향대학교</div>정보보호학 학사
+  </div>
+</div>
+
+---
+
+### 논문
+김준영 외 4인. (2023). SQL Injection 공격 및 대응기법 분석. 학사학위논문, 순천향대학교.
