@@ -6,7 +6,7 @@ tags: ["spring"]
 link: "/기술/spring/spring-security/"
 ---
 
-# Spring Security란
+## Spring Security란
 
 > 스프링 기반 애플리케이션의 인증과 권한을 담당하는 하위 프레임워크
 
@@ -20,12 +20,12 @@ link: "/기술/spring/spring-security/"
 	spring.security.user.name = 1234
 ```
 
-# 문제점
+## 문제점
 
 - 계정 추가, 권한 추가, DB 연동의 복잡함
 - 기본적인 보안 기능 외에 시스템에서 필요로 하는 더 세부적이고 추가적인 부안기능 필요
 
-# 사용자 정의 보안기능 구현
+## 사용자 정의 보안기능 구현
 
 - SecurityConfig 설정 클래스 생성, 인증/인가 API를 만들어 보안성을 높일 수 있다.
 
@@ -46,7 +46,7 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
       	.
 ```
 
-# Login Validation Flow
+## Login Validation Flow
 
 ![](https://velog.velcdn.com/images/1998/post/883915a1-7ead-4763-ba5d-fe073cd160df/image.png)
 
