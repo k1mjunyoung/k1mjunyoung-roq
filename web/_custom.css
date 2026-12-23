@@ -89,6 +89,14 @@ main.site-main td code {
     order: 1;
 }
 
+/* Nested TOC entries are set apart by a short indent and smaller text.
+   The theme adds a left line and indents them 36px. */
+.toc-menu li ul {
+    margin-left: 0.75rem;
+    padding-left: 0;
+    border-left-width: 0;
+}
+
 /* The series box is outside .article-content, so it needs the same text styles */
 .post-layout-wrapper > .series {
     @apply prose dark:prose-invert max-w-none;
