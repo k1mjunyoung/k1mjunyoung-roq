@@ -72,9 +72,12 @@ main.site-main {
     overflow-wrap: break-word;
 }
 
-/* break-word does not shrink a table's minimum width, so long code in a cell needs anywhere */
-main.site-main td code {
-    overflow-wrap: anywhere;
+/* break-word does not shrink a table's minimum width, so long code in a cell needs anywhere.
+   The first column usually holds names, which anywhere splits mid-word, so it is left out. */
+@media (width < 48rem) {
+    main.site-main td:not(:first-child) code {
+        overflow-wrap: anywhere;
+    }
 }
 
 /* Post layout: series box and TOC sit between the title and the body on phones,
