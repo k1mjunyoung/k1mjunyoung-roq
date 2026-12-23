@@ -14,6 +14,12 @@
     --color-accent-950: #2d1a10;
 }
 
+/* Latin stays on Atkinson Hyperlegible, which has no Hangul, so Korean falls to Pretendard.
+   The stylesheet that loads Pretendard is linked in templates/layouts/main.html. */
+@theme {
+    --font-sans: 'Atkinson Hyperlegible', 'Pretendard Variable', Pretendard, system-ui, -apple-system, sans-serif;
+}
+
 /* Mascot logo sizing */
 .roq-hero-logo {
     @apply w-[180px];
