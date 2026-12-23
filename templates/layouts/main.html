@@ -14,7 +14,7 @@ theme-layout: main
 {#search-script /}
 {/head}
 {#nav-extra}
-{#if device == 'mobile'}{#search-button-input /}{#else}{#search-button /}{/if}
+{#if device != 'mobile'}{#search-button /}{/if}
 {/nav-extra}
 {#search-overlay /}
 {#insert /}

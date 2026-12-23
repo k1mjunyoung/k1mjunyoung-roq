@@ -24,3 +24,56 @@
 .roq-hero-logo {
     @apply w-[180px];
 }
+
+/* Header search button: drawn like the other header icons (2px outline, text color).
+   The search plugin's own icon is a solid black glyph. */
+.site-header .search-button {
+    --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0M21 21l-6-6'/%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+    margin-inline: 8px; /* 16px gap of .desktop-nav + 8px = the 24px between the other icons */
+    opacity: 1;
+    background: currentColor;
+    -webkit-mask: var(--icon) center / 20px 20px no-repeat;
+    mask: var(--icon) center / 20px 20px no-repeat;
+}
+
+/* Phones: the header shows only the search button from the desktop nav, left of the menu button */
+@media (width < 48rem) {
+    .desktop-nav {
+        display: flex;
+        order: 1;
+        margin-left: auto;
+    }
+
+    .desktop-nav > :not(.search-button) {
+        display: none;
+    }
+
+    #mobile-menu-button {
+        order: 2;
+    }
+
+    /* As an inline box the menu glyph sits 3px above the logo and the search glyph */
+    #mobile-menu-button .icon {
+        display: block;
+    }
+
+    /* Same touch area as the menu button next to it */
+    .site-header .search-button {
+        width: 36px;
+        height: 36px;
+        margin-inline: 0;
+    }
+}
+
+/* Search dialog: the plugin makes it 1000px wide */
+@media (width >= 48rem) {
+    .search-overlay .search-overlay-content {
+        max-width: 600px;
+    }
+
+    .search-overlay .search-results {
+        max-height: 60vh;
+    }
+}
