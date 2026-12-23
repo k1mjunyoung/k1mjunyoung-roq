@@ -67,6 +67,56 @@
     }
 }
 
+/* A bare URL is one long word. Let it wrap instead of widening the page. */
+main.site-main {
+    overflow-wrap: break-word;
+}
+
+/* break-word does not shrink a table's minimum width, so long code in a cell needs anywhere */
+main.site-main td code {
+    overflow-wrap: anywhere;
+}
+
+/* Post layout: series box and TOC sit between the title and the body on phones,
+   and the TOC moves to the right of the body on wide screens.
+   The theme puts the TOC below the body on phones and left of it on wide screens. */
+.post-layout-wrapper .content-toc {
+    order: 0;
+    margin-top: 0;
+}
+
+.post-layout-wrapper .post-content-area {
+    order: 1;
+}
+
+/* The TOC is one flat list. Every entry has the ## text size, and ### is set apart by indent only */
+.toc-menu li a {
+    @apply text-sm;
+}
+
+.toc-menu li[data-level="2"] {
+    margin-left: 0.75rem;
+}
+
+/* The series box is outside .article-content, so it needs the same text styles */
+.post-layout-wrapper > .series {
+    @apply prose dark:prose-invert max-w-none;
+}
+
+@media (width >= 64rem) {
+    .post-layout-wrapper {
+        flex-wrap: wrap;
+    }
+
+    .post-layout-wrapper > .series {
+        flex-basis: 100%;
+    }
+
+    .post-layout-wrapper .content-toc {
+        order: 2;
+    }
+}
+
 /* Search dialog: the plugin makes it 1000px wide */
 @media (width >= 48rem) {
     .search-overlay .search-overlay-content {
