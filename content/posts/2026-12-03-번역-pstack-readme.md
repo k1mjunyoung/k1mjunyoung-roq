@@ -2,7 +2,7 @@
 title: "[번역] pstack README: AI 에이전트에게 엄밀한 엔지니어링을 시키는 스킬 모음"
 description: "AI 에이전트에게 엄밀한 엔지니어링을 시키는 pstack README 한국어 번역"
 date: 2026-12-03
-tags: ["번역", "pstack", "Cursor", "Claude Code", "ai"]
+tags: ["translation", "pstack", "Cursor", "Claude Code", "ai"]
 link: "/기술/ai/번역-pstack-readme/"
 ---
 
