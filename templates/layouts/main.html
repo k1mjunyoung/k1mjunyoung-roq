@@ -1,0 +1,19 @@
+---
+theme-layout: main
+---
+{#head}
+<script type="module">
+  // lunr trims words with \W, which matches Hangul, so Korean words never reach the search index.
+  const replace = String.prototype.replace;
+  const unicode = { '^\\W+': /^[^\p{L}\p{N}_]+/u, '\\W+$': /[^\p{L}\p{N}_]+$/u };
+  String.prototype.replace = function (pattern, value) {
+    return replace.call(this, (pattern instanceof RegExp && unicode[pattern.source]) || pattern, value);
+  };
+</script>
+{#search-script /}
+{/head}
+{#nav-extra}
+{#if device == 'mobile'}{#search-button-input /}{#else}{#search-button /}{/if}
+{/nav-extra}
+{#search-overlay /}
+{#insert /}

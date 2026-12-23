@@ -1,0 +1,23 @@
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+{@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
+{!
+  Replaces the og-card plugin's template of the same name, which has two defects in 2.2.1:
+  - it prints a relative og:image, which crawlers ignore
+  - every posts/<dir>/index.md writes to /og/posts/index.png, so those posts would show each other's card
+!}
+{#let card=page.data.getString('og-image')}
+{#if card && card != '/og/posts/index.png'}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image:src" content="{site.url(card).absolute}" />
+  <meta property="og:image" content="{site.url(card).absolute}" />
+  <meta property="og:image:width" content="{page.data.getString('og-image-width')}" />
+  <meta property="og:image:height" content="{page.data.getString('og-image-height')}" />
+  <meta name="twitter:image:alt" content="{page.data.getString('og-image-alt')}" />
+{#else if page.image}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image:src" content="{page.image.absolute}" />
+  <meta property="og:image" content="{page.image.absolute}" />
+{#else}
+  <meta name="twitter:card" content="summary">
+{/if}
+{/let}
