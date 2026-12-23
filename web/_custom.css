@@ -77,6 +77,37 @@ main.site-main td code {
     overflow-wrap: anywhere;
 }
 
+/* Post layout: series box and TOC sit between the title and the body on phones,
+   and the TOC moves to the right of the body on wide screens.
+   The theme puts the TOC below the body on phones and left of it on wide screens. */
+.post-layout-wrapper .content-toc {
+    order: 0;
+    margin-top: 0;
+}
+
+.post-layout-wrapper .post-content-area {
+    order: 1;
+}
+
+/* The series box is outside .article-content, so it needs the same text styles */
+.post-layout-wrapper > .series {
+    @apply prose dark:prose-invert max-w-none;
+}
+
+@media (width >= 64rem) {
+    .post-layout-wrapper {
+        flex-wrap: wrap;
+    }
+
+    .post-layout-wrapper > .series {
+        flex-basis: 100%;
+    }
+
+    .post-layout-wrapper .content-toc {
+        order: 2;
+    }
+}
+
 /* Search dialog: the plugin makes it 1000px wide */
 @media (width >= 48rem) {
     .search-overlay .search-overlay-content {

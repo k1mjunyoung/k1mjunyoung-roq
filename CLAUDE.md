@@ -61,6 +61,6 @@ my-site/
 
 ## Project exceptions
 
-- `templates/layouts/post.html` wraps the theme `post` layout for Series. The documented `post-series` layout fails the build while no post has `series` (Roq 2.2.1).
+- `templates/layouts/post.html` wraps the theme `post` layout for Series. The documented `post-series` layout fails the build while no post has `series` (Roq 2.2.1). Including `partials/roq-series.html` from `templates/partials/` fails the same way, so keep the include in this layout.
 - `src/main/resources/templates/partials/og-card/seoImage.html` must stay there. In `templates/partials/` it does not override the plugin template.
 - Write post tags with ASCII characters. Roq 2.2.1 slugify drops Hangul, so Korean tags become an empty name and merge into one `#` tag.

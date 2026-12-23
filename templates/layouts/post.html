@@ -2,5 +2,12 @@
 theme-layout: post
 series: ""
 ---
-{#if page.data.series}{#include partials/roq-series.html /}{/if}
+{#if page.data.series}
+{#include partials/roq-series.html /}
+<!-- The box goes above the TOC, which sits outside the body. Including it from there fails the build. -->
+<script>
+  const box = document.querySelector('.article-content > .series')
+  if (box) document.querySelector('.post-layout-wrapper').prepend(box)
+</script>
+{/if}
 {#insert /}
