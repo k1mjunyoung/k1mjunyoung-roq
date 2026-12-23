@@ -67,6 +67,16 @@
     }
 }
 
+/* A bare URL is one long word. Let it wrap instead of widening the page. */
+main.site-main {
+    overflow-wrap: break-word;
+}
+
+/* break-word does not shrink a table's minimum width, so long code in a cell needs anywhere */
+main.site-main td code {
+    overflow-wrap: anywhere;
+}
+
 /* Search dialog: the plugin makes it 1000px wide */
 @media (width >= 48rem) {
     .search-overlay .search-overlay-content {
